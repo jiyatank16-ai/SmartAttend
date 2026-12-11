@@ -1,11 +1,8 @@
-# Smart Attendance AI - dependencies (Windows 11, Python 3.10 - 3.12)
-# NOTE: "face_recognition" itself is installed in a second step with --no-deps
-# (see README.md / install.ps1) so pip does not try to compile dlib from source.
 streamlit==1.41.1
 numpy==1.26.4
 pandas==2.2.3
 plotly==5.24.1
-opencv-python==4.10.0.84
+opencv-python-headless==4.10.0.84
 Pillow>=10.0,<12.0
 cryptography>=42.0
 Click>=8.0
